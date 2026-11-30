@@ -22,3 +22,8 @@ fiel mir gerade ein
 # noch was
 
 lalal
+
+# personal information
+
+You find personal information [here](about.md).
+
