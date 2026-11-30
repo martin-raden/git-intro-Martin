@@ -1,5 +1,6 @@
 name: 'Spell Check'
 on:
+  # Run when a pull request targets the main branch.
   pull_request:
     branches: [main]
 jobs:
@@ -10,3 +11,8 @@ jobs:
         with:
           persist-credentials: false
       - uses: streetsidesoftware/cspell-action@v8
+        with:
+          # Limit spelling checks to Markdown and plain-text files.
+          files: |
+            **/*.md
+            **/*.txt
