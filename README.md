@@ -23,7 +23,3 @@ fiel mir gerade ein
 
 lalal
 
-# personal information
-
-You find personal information [here](about.md).
-
