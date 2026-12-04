@@ -9,20 +9,12 @@
 
 ## next level
 
-juhu.. its locally avaible
+its locally available
 
-# noch ne online änderung
+# another change
 
-hier ist was los
+this is new
 
-# noch was anderes
+# personal information
 
-fiel mir gerade ein
-
-# noch was
-
-lalal
-
-# persönliche infos
-
-die sind [hier](about.md) zu finden
+can be found [here](about.md)
