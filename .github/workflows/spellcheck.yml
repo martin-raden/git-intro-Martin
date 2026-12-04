@@ -12,3 +12,7 @@ jobs:
         with:
           persist-credentials: false
       - uses: streetsidesoftware/cspell-action@v9
+        with:
+          files: |
+            **/*.md
+            **/*.txt
