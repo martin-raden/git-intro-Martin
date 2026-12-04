@@ -23,3 +23,6 @@ fiel mir gerade ein
 
 lalal
 
+# persönliche infos
+
+die sind [hier](about.md) zu finden
