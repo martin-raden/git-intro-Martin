@@ -25,4 +25,4 @@ lalal
 
 # persönliche infos
 
-die sind [hier](about.md) zu finden
+die sind [hier](about.md) zufinden
